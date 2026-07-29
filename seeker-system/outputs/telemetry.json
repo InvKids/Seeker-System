@@ -1,0 +1,10 @@
+{
+    "state": "LOST",
+    "confidence": 0,
+    "fps": 29.13,
+    "target_x": 39.62938690185547,
+    "target_y": 465.40350341796875,
+    "cpu": 41.7,
+    "cpu_temp": 70.0,
+    "mavlink": false
+}

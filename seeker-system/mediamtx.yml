@@ -1,0 +1,62 @@
+# mediamtx.yml -- konfigurasi MediaMTX untuk Seeker System.
+#
+# Alur: realtime_seeker.py (ffmpeg libx264) --RTSP publish--> MediaMTX
+#       --WebRTC (WHEP)--> browser dashboard.
+#
+# MediaMTX (dulu rtsp-simple-server) adalah satu binary statis -- tidak
+# perlu dependency. Lihat scripts/install_mediamtx.sh untuk pasang di Pi 5.
+#
+# Hanya opsi yang relevan yang di-set di sini; sisanya pakai default.
+
+logLevel: info
+logDestinations: [stdout]
+
+# ---- Timeouts diperkecil supaya reconnect cepat saat publisher (ffmpeg)
+#      putus-nyambung. ----
+readTimeout: 10s
+writeTimeout: 10s
+
+# =========================================================
+# RTSP -- port publish dari ffmpeg (realtime_seeker.py)
+# =========================================================
+rtsp: yes
+rtspTransports: [tcp]
+rtspAddress: :8554
+
+# =========================================================
+# WebRTC -- yang ditonton browser (low latency, drop-late-frames)
+# =========================================================
+webrtc: yes
+webrtcAddress: :8889
+# ICE host candidates: untuk akses LAN (drone <-> ground station di wifi
+# yang sama) ini sudah cukup. localTCP dinyalakan sebagai cadangan kalau
+# UDP diblok jaringan.
+webrtcLocalUDPAddress: :8189
+webrtcLocalTCPAddress: :8189
+# Kalau IP Pi statik/diketahui, isi di sini supaya kandidat ICE benar saat
+# diakses dari perangkat lain (opsional; kosongkan untuk auto-detect):
+# webrtcAdditionalHosts: [192.168.1.50]
+
+# =========================================================
+# Low-Latency HLS -- fallback untuk akses JARAK JAUH lewat tunnel/HTTP
+# (WebRTC butuh UDP/ICE yang sering tidak lewat Cloudflare Tunnel; LL-HLS
+#  jalan di atas HTTP biasa jadi tetap bisa ditembus tunnel).
+# =========================================================
+hls: yes
+hlsAddress: :8888
+hlsVariant: lowLatency
+hlsAlwaysRemux: yes
+
+# RTMP & playback API tidak dipakai -> matikan biar port bersih.
+rtmp: no
+playback: no
+
+# =========================================================
+# PATHS
+# =========================================================
+paths:
+  # Stream utama seeker. ffmpeg publish ke rtsp://127.0.0.1:8554/seeker,
+  # browser baca di http://<pi>:8889/seeker (WebRTC) atau
+  # http://<pi>:8888/seeker (LL-HLS).
+  seeker:
+    source: publisher

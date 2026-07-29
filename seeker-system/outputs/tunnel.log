@@ -1,0 +1,59 @@
+{"level":"info","time":"2026-07-13T11:52:26Z","message":"Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps"}
+{"level":"info","time":"2026-07-13T11:52:26Z","message":"Requesting new quick Tunnel on trycloudflare.com..."}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"+--------------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"|  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"|  https://ultimate-postcards-accuracy-wage.trycloudflare.com                                |"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"+--------------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp /etc/cloudflared /usr/local/etc/cloudflared]"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"Version 2026.7.0 (Checksum a4c14d1dfb4ea1092da4b64ede05fab7092ba8a424c7df1e7747f5232a4127ff)"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"GOOS: linux, GOVersion: go1.26.4, GoArch: arm64"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"Settings: map[ha-connections:1 logfile:outputs/tunnel.log protocol:quic url:http://localhost:5000]"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"cloudflared will not automatically update if installed by a package manager."}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"Generated Connector ID: b1d0bfb8-ab85-4d48-88a5-fdcd2efaaeea"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"Initial protocol quic"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"ICMP proxy will use 192.168.1.121 as source for IPv4"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"ICMP proxy will use fe80::6109:c95c:bdc4:d151 in zone wlan0 as source for IPv6"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"ICMP proxy will use 192.168.1.121 as source for IPv4"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"ICMP proxy will use fe80::6109:c95c:bdc4:d151 in zone wlan0 as source for IPv6"}
+{"level":"info","time":"2026-07-13T11:52:32Z","message":"Starting metrics server on 127.0.0.1:20241/metrics"}
+{"level":"info","event":0,"ip":"198.41.192.7","connIndex":0,"time":"2026-07-13T11:52:32Z","message":"Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256]"}
+{"level":"info","event":0,"connection":"c1962f57-78b9-4b6a-ac59-5bb9965e4180","connIndex":0,"location":"sin19","ip":"198.41.192.7","protocol":"quic","time":"2026-07-13T11:52:33Z","message":"Registered tunnel connection"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"+-------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|                               CONNECTIVITY PRE-CHECKS                               |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"+-------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  COMPONENT         TARGET                     STATUS  DETAILS                       |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|                                                                                     |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"|  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |"}
+{"level":"info","time":"2026-07-13T11:52:38Z","message":"+-------------------------------------------------------------------------------------+"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"DNS Resolution","target":"region1.v2.argotunnel.com","status":"pass","details":"DNS Resolved successfully","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"DNS Resolution","target":"region2.v2.argotunnel.com","status":"pass","details":"DNS Resolved successfully","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"UDP Connectivity","target":"region1.v2.argotunnel.com","status":"pass","details":"QUIC connection successful","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"UDP Connectivity","target":"region2.v2.argotunnel.com","status":"pass","details":"QUIC connection successful","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"TCP Connectivity","target":"region1.v2.argotunnel.com","status":"pass","details":"HTTP/2 connection successful","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"TCP Connectivity","target":"region2.v2.argotunnel.com","status":"pass","details":"HTTP/2 connection successful","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","component":"Cloudflare API","target":"api.cloudflare.com:443","status":"pass","details":"API is reachable","time":"2026-07-13T11:52:38Z","message":"precheck"}
+{"level":"info","run_id":"325214cf-a62a-40f3-b91c-80d2312c5986","hard_fail":false,"suggested_protocol":"quic","time":"2026-07-13T11:52:38Z","message":"precheck complete"}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:5000","ingressRule":0,"error":"stream 81 canceled by remote with error code 0","time":"2026-07-13T12:06:43Z"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"stream 81 canceled by remote with error code 0","type":"http","dest":"https://ultimate-postcards-accuracy-wage.trycloudflare.com/telemetry_stream","time":"2026-07-13T12:06:43Z","message":"Request failed"}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:5000","ingressRule":0,"error":"stream 77 canceled by remote with error code 0","time":"2026-07-13T12:06:43Z"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"stream 77 canceled by remote with error code 0","type":"http","dest":"https://ultimate-postcards-accuracy-wage.trycloudflare.com/video_feed","time":"2026-07-13T12:06:43Z","message":"Request failed"}
+{"level":"info","time":"2026-07-13T12:07:24Z","message":"Initiating graceful shutdown due to signal interrupt ..."}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:5000","ingressRule":0,"error":"unexpected EOF","time":"2026-07-13T12:07:24Z"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"unexpected EOF","type":"http","dest":"https://ultimate-postcards-accuracy-wage.trycloudflare.com/telemetry_stream","time":"2026-07-13T12:07:24Z","message":"Request failed"}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:5000","ingressRule":0,"error":"unexpected EOF","time":"2026-07-13T12:07:24Z"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"unexpected EOF","type":"http","dest":"https://ultimate-postcards-accuracy-wage.trycloudflare.com/video_feed","time":"2026-07-13T12:07:24Z","message":"Request failed"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"context canceled","time":"2026-07-13T12:07:24Z","message":"failed to run the datagram handler"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"control stream encountered a failure while serving","time":"2026-07-13T12:07:24Z","message":"failed to serve tunnel connection"}
+{"level":"error","event":0,"ip":"198.41.192.7","connIndex":0,"error":"control stream encountered a failure while serving","time":"2026-07-13T12:07:24Z","message":"Serve tunnel error"}
+{"level":"info","event":0,"ip":"198.41.192.7","connIndex":0,"time":"2026-07-13T12:07:24Z","message":"Retrying connection in up to 1s"}
+{"level":"error","connIndex":0,"time":"2026-07-13T12:07:24Z","message":"Connection terminated"}
+{"level":"error","time":"2026-07-13T12:07:24Z","message":"no more connections active and exiting"}
+{"level":"info","time":"2026-07-13T12:07:24Z","message":"Tunnel server stopped"}
+{"level":"info","time":"2026-07-13T12:07:24Z","message":"Metrics server stopped"}

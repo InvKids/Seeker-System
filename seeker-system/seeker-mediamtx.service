@@ -1,0 +1,18 @@
+[Unit]
+Description=Seeker System - MediaMTX (RTSP in -> WebRTC/LL-HLS out)
+After=network.target
+# realtime_seeker.py mem-publish RTSP ke sini, jadi MediaMTX harus siap
+# lebih dulu. Tambahkan di seeker.service:  After=seeker-mediamtx.service
+Before=seeker.service
+
+[Service]
+Type=simple
+User=ta
+ExecStart=/usr/local/bin/mediamtx /usr/local/etc/mediamtx.yml
+Restart=always
+RestartSec=3
+StandardOutput=append:/home/ta/seeker-system/logs/mediamtx.log
+StandardError=append:/home/ta/seeker-system/logs/mediamtx_error.log
+
+[Install]
+WantedBy=multi-user.target
